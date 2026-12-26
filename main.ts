@@ -1,5 +1,5 @@
 // One-Line Recipe for the Perfect Grilled Cheese Sandwich (make.fun, program/v1)
-// Writes exactly one judged line (187 chars) to /output/entry.txt and stdout.
+// Writes exactly one judged line to /output/entry.txt and stdout.
 import { mkdirSync, writeFileSync } from 'node:fs';
 
 const line =
